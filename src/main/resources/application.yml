@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: langchain4j-deepseek-course
+
+server:
+  port: 8080
+
+langchain4j:
+  open-ai:
+    chat-model:
+      base-url: ${DEEPSEEK_BASE_URL:https://api.deepseek.com/v1}
+      api-key: ${DEEPSEEK_API_KEY:replace-with-your-deepseek-api-key}
+      model-name: ${DEEPSEEK_MODEL:deepseek-v4-flash}
+      temperature: 0.2
+      max-completion-tokens: 2048
+      timeout: 60s
+      max-retries: 2
+      log-requests: false
+      log-responses: false
+    streaming-chat-model:
+      base-url: ${DEEPSEEK_BASE_URL:https://api.deepseek.com/v1}
+      api-key: ${DEEPSEEK_API_KEY:replace-with-your-deepseek-api-key}
+      model-name: ${DEEPSEEK_MODEL:deepseek-v4-flash}
+      temperature: 0.2
+      max-completion-tokens: 2048
+      timeout: 60s
+      max-retries: 2
+      log-requests: false
+      log-responses: false

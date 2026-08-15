@@ -1,0 +1,18 @@
+target/
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+*.log
+.DS_Store
+
+.env
+application-local.yml
+config/application-local.yml
+
+# Never commit real API keys.
+secrets/
+credentials/
